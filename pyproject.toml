@@ -1,0 +1,6 @@
+[project]
+name = "assistant"
+version = "0.1.0"
+description = "A personal AI assistant (notes + tasks) for Claude, built with MCP"
+requires-python = ">=3.10"
+dependencies = ["mcp[cli]>=2.0,<3"]
